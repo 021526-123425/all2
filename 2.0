@@ -13,8 +13,6 @@ Press: ALT+F4
 Press: ALT+F4
 Press: ALT+F4
 <2>
-Have a system!
-git clone https://github.com/021526-123425/System7.1
-pgrep -f 'System7.1' | grep -v "$(pgrep -fo 'System7.1')" | xargs -r kill -TERM && echo "
-Delay: 1000
-git clone https://github.com/021526-123425/all2
+git clone https://github.com/021526-123425/00
+Delay: 300
+git clone https://github.com/021526-123425/All1
